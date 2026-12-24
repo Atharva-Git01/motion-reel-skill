@@ -28,14 +28,11 @@ This is a "skill" for Claude Code: a folder of written instructions, plus helper
 
 The video is drawn by code on a web page. For any moment in time the page can paint exactly that frame, so a browser (driven by Playwright) photographs the frames one by one and ffmpeg joins them into a video.
 
-```mermaid
-flowchart LR
-    A["Your website"] --> B["Phone-size screenshots"]
-    B --> C["Timeline and shot list"]
-    C --> D["Animated web page"]
-    D --> E["Review of still frames"]
-    E --> F["Rendered video with sound"]
-```
+1. Take phone-size screenshots of your website.
+2. Write a timeline and a shot list.
+3. Build an animated web page.
+4. Review still frames.
+5. Render the video, with sound.
 
 In the one run timed in [ERRORS.md](ERRORS.md), the final render of 20 seconds at 60 frames per second took 9 minutes, and a 30 fps draft about 3.
 
